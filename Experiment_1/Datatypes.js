@@ -25,18 +25,18 @@ console.log(typeof greet);
 
 
 
-// 1. var
+// 1 var
 var username = "Viraj";
 var username = "Rahul";  
 name = "Amit";       
 console.log(name);
 
-// 2. let
+// 2 let
 let mark = 20;
 mark= 22;
 console.log(mark);
 
-// 3. const
+// 3 const
 const pi = 3.14;
 console.log(pi);
 
@@ -77,3 +77,6 @@ console.log("Addition:", calculator(x, y, "+"));
 console.log("Subtraction:", calculator(x, y, "-"));
 console.log("Multiplication:", calculator(x, y, "*"));
 console.log("Division:", calculator(x, y, "/"));
+
+
+

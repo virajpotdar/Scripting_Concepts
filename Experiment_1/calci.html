@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+  </head>
+  <body>
+    Enter number 1:
+    <input type="number" id="num1" /><br /><br />
+    Enter number 2:
+    <input type="number" id="num2" /><br /><br />
+    <button onclick="calculate('+')">Addition</button>
+    <button onclick="calculate('-')">Subtraction</button>
+    <button onclick="calculate('*')">Multiplication</button>
+    <button onclick="calculate('/')">Division</button><br /><br />
+    Result:
+    <input type="text" id="result" readonly />
+
+    <script src="calculator.js"></script>
+  </body>
+</html>
